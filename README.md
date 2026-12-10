@@ -9,4 +9,4 @@
 - **Temel Kavramlar:** Veri seti (Dataset), Eğitim (Training), Tahmin (Inference).
 
 ## 💡 Önemli Noktalar
-- [Derste hocanın vurguladığı önemli bir notu buraya ekleyebilirsin.]
+-
