@@ -1,6 +1,4 @@
 # Hafta 1: Yapay Zekaya Giriş
-
-**Tarih:** [10 Aralık 2026]  
 **Konu:** Yapay Zeka Nedir? Tarihçesi ve Kullanım Alanları
 
 ## 📝 Ders Notları
