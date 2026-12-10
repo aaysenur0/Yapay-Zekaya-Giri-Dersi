@@ -10,9 +10,6 @@
 
 ## 💡 Önemli Noktalar
 # 📘 Teorik Ders Notları
-
-Bu klasörde Yapay Zeka dersi boyunca işlenen temel kavramlar, tanımlar ve teorik özetler yer almaktadır.
-
 Temel Öğrenme Türleri
 1. **Gözetimli Öğrenme (Supervised Learning):** Etiketli verilerle model eğitimi.
 2. **Gözetimsiz Öğrenme (Unsupervised Learning):** Etiketsiz verilerde gizli örüntü ve grupları bulma.
